@@ -1,6 +1,6 @@
 #EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://cdn.nodeimage.com/i/wFQCILltYcPgJjvOUbi8e7hzK4jDmcwF.webp" group-title="•咪咕「移动」",睛彩广场舞「移动」
 http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=FLQ367
-#EXTINF:-1 tvg-id="睛彩少年" tvg-name="睛彩青少" tvg-logo="https://cdn.nodeimage.com/i/M1trYELXjtc9JG4o29VpG8XF7eY293Vy.webp" group-title="•咪咕「移动」",睛彩青少「移动」
+#EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://cdn.nodeimage.com/i/M1trYELXjtc9JG4o29VpG8XF7eY293Vy.webp" group-title="•咪咕「移动」",睛彩青少「移动」
 http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=FLQ367
 #EXTINF:-1 tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://cdn.nodeimage.com/i/DE2I4dGIptkK6uJXPebTYzPGYY8OwRMh.webp" group-title="•咪咕「移动」",睛彩竞技「移动」
 http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=FLQ367
